@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흥신소 제보 접수처</title>
+<meta name="description" content="흥신소(heungsinso)에 사라진 방송, 더빙판, 인터넷 영상을 제보하는 페이지.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap">
+<style>
+/* 흥신소 제보 접수처 — 윈도우 95 바탕화면
+   청록 바탕 위에 안내 창(메모장)과 제보서 창, 아래에 작업 표시줄과 시계 */
+@font-face{font-family:'Plex Text';src:url(https://cdn.jsdelivr.net/npm/@ibm/plex-mono@1.1.0/fonts/complete/woff2/IBMPlexMono-Text.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Plex Text';src:url(https://cdn.jsdelivr.net/npm/@ibm/plex-mono@1.1.0/fonts/complete/woff2/IBMPlexMono-SemiBold.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--desk:#008080;--face:#c0c0c0;--hi:#fff;--lo:#808080;--dk:#000;--lt:#dfdfdf;--navy:#000080;--pink:#FF00FF;--blue:#0A05CC}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--desk);color:#000;font:12px/1.5 'Plex Text','IBM Plex Mono','Courier New',monospace;overflow-x:hidden;-webkit-font-smoothing:auto}
+.kr{font-family:Gulim,'굴림','Nanum Gothic',sans-serif;font-size:12px}
+a{color:var(--navy)}
+p{margin:0 0 .8em}
+.out{box-shadow:inset -1px -1px var(--dk),inset 1px 1px var(--hi),inset -2px -2px var(--lo),inset 2px 2px var(--lt)}
+.in{box-shadow:inset -1px -1px var(--hi),inset 1px 1px var(--lo),inset -2px -2px var(--lt),inset 2px 2px var(--dk)}
+.btn{font:inherit;color:#000;background:var(--face);border:0;min-width:75px;height:23px;padding:0 10px;cursor:pointer}
+.btn:active{box-shadow:inset 1px 1px var(--dk),inset -1px -1px var(--hi),inset 2px 2px var(--lo),inset -2px -2px var(--lt)}
+.btn:focus-visible{outline:1px dotted #000;outline-offset:-5px}
+.btn[disabled]{color:var(--lo);text-shadow:1px 1px var(--hi)}
+.desk{min-height:calc(100vh - 30px);min-height:calc(100dvh - 30px);padding:24px;display:flex;gap:24px;align-items:stretch;align-content:center;justify-content:center;flex-wrap:wrap}
+body{padding-bottom:30px}
+.win{background:var(--face);padding:3px;display:flex;flex-direction:column}
+.tb{height:20px;display:flex;align-items:center;gap:4px;padding:0 2px 0 3px;background:var(--navy);color:#fff;font-weight:700;user-select:none}
+.tb .t{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .ico{width:16px;height:16px;flex:none;background:linear-gradient(135deg,#fff 0 45%,#ffff80 45%);border:1px solid #808000}
+.tb button{width:16px;height:14px;border:0;padding:0;background:var(--face);font:700 9px/1 Tahoma,sans-serif;color:#000;display:grid;place-items:center;cursor:pointer}
+.mb{display:flex;gap:2px;padding:2px 1px}
+.mb span{padding:1px 6px}
+.mb span::first-letter{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:760px){</style>
+</head>
+<body>
+<main class="desk">
+
+<style>
+.note{width:min(430px,100%)}
+.note .pad{flex:1;background:#fff;margin:0 0 1px;padding:10px 12px;font:12px/1.6 'Plex Text','IBM Plex Mono','Courier New',monospace}
+.note ol{margin:0 0 .8em;padding-left:1.4em}
+.note .small{color:#555}
+</style>
+<section class="win out note" aria-label="안내">
+  <div class="tb"><span class="ico"></span><span class="t">읽어주세요.txt - 메모장</span><button class="out" aria-hidden="true" tabindex="-1">_</button><button class="out" aria-hidden="true" tabindex="-1">▫</button><button class="out" aria-hidden="true" tabindex="-1">×</button></div>
+  <div class="mb" aria-hidden="true"><span>File</span><span>Edit</span><span>Search</span><span>Help</span></div>
+  <div class="pad in">
+    <p>HEUNGSINSO 흥신소 · 제보 접수처<br>@heungsinso.kr</p>
+    <p>흥신소는 한 번 공개됐다가 지금은 어디서도 볼 수 없게 된 방송, 더빙판, 인터넷 영상을 찾는 로스트 미디어 사무소입니다.</p>
+    <p>기억나는 것이 있다면 제보서에 적어 주세요. 반쪽짜리 기억도, 틀린 기억도 괜찮습니다. 다만 한 줄이라도 단서가 있어야 사건 파일을 열 수 있습니다.</p>
+    <ol>
+      <li>제목이나 기억나는 이름을 적습니다.</li>
+      <li>언제, 어디서 봤는지 적습니다. 틀려도 됩니다.</li>
+      <li>장면, 노래, 색깔, 같이 본 사람처럼 떠오르는 건 전부 적습니다.</li>
+      <li>답장을 받고 싶으면 연락처를 남깁니다. 비워 둬도 접수됩니다.</li>
+    </ol>
+    <p class="small">보내 주신 제보의 제목과 내용은 제보 목록에 공개됩니다. 연락처는 공개되지 않고 제보 답장에만 씁니다. 찾을 뿐, 팔지 않습니다. 불법 복제 요청은 받지 않습니다.</p>
+    <p><button class="btn out" type="button" id="openIndex">제보 목록 보기 (Index)</button></p>
+  </div>
+</section>
+
+<style>
+.formwin{width:min(520px,100%)}
+.form,.receipt{padding:10px 10px 8px;flex:1;display:flex;flex-direction:column}
+.form .foot{margin-top:auto}
+.form h2,.receipt h2{font-size:13px;font-weight:700;margin:0 0 2px}
+.form .no{color:#404040;margin:0 0 10px;font-variant-numeric:tabular-nums}
+fieldset{border:0;margin:8px 0 10px;padding:14px 10px 6px;box-shadow:inset -1px -1px var(--hi),inset 1px 1px var(--lo),inset -2px -2px var(--lo),inset 2px 2px var(--hi);position:relative}
+legend{padding:0 4px;margin-left:4px;background:var(--face);position:relative;top:7px}
+.form label{display:block;margin:0 0 8px}
+.form label > span{display:block;margin-bottom:2px}
+.form label > span::first-letter{text-decoration:underline}
+.form label em{font-style:normal;color:#c00}
+.form input,.form textarea{width:100%;border:0;background:#fff;font:12px/1.5 'Plex Text','IBM Plex Mono','Courier New',Gulim,'굴림','Nanum Gothic',monospace;color:#000;padding:4px 5px;border-radius:0;outline:0}
+.form input:focus,.form textarea:focus{outline:1px dotted #000;outline-offset:-4px}
+.form textarea{resize:vertical;min-height:8em}
+@media (pointer:coarse){.form input,.form textarea{font-size:16px}}
+.form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 10px}
+.form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .msg{min-height:1.4em;color:#c00;margin:0 0 6px}
+.form .foot{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.form .count{color:#404040}
+.form .bts{display:flex;gap:6px}
+.sb{display:flex;gap:2px;margin-top:2px}
+.sb > span{flex:1;padding:2px 4px;box-shadow:inset -1px -1px var(--hi),inset 1px 1px var(--lo);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.receipt{display:none}
+.formwin.flipped .form{display:none}
+.formwin.flipped .receipt{display:flex}
+.receipt .box{display:flex;gap:12px;align-items:flex-start;margin:6px 0 10px}
+.receipt .ok{width:32px;height:32px;flex:none;border-radius:50%;background:#fff;border:2px solid var(--navy);display:grid;place-items:center;color:var(--navy);font-weight:700}
+.receipt dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 8px;margin:0 0 10px;padding:8px;background:#fff}
+.receipt dt{color:#404040}
+.receipt dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.receipt .stamp{display:inline-block;border:2px solid var(--pink);color:var(--pink);padding:2px 8px;transform:rotate(-5deg);font-weight:700;letter-spacing:2px;margin:0 0 8px}
+.receipt .bts{display:flex;justify-content:flex-end}
+@media (max-width:520px){.form .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="win out formwin" id="formSheet" aria-label="제보서">
+  <div class="tb"><span class="ico"></span><span class="t" id="fwTitle">제보서.exe</span><button class="out" aria-hidden="true" tabindex="-1">_</button><button class="out" aria-hidden="true" tabindex="-1">▫</button><button class="out" aria-hidden="true" tabindex="-1">×</button></div>
+  <form class="form" id="tipForm" novalidate>
+    <h2>흥신소 제보서</h2>
+    <p class="no" id="draftNo">No. ——</p>
+    <fieldset><legend>무엇을 찾나요</legend>
+      <label><span>제목 / 기억나는 이름 <em>*</em></span><input class="in" name="title" id="fTitle" maxlength="200" required autocomplete="off"></label>
+      <div class="row">
+        <label><span>본 시기 (연도)</span><input class="in" name="year" maxlength="40" placeholder="예: 2004년쯤" autocomplete="off"></label>
+        <label><span>어디서 봤는지 (채널·사이트)</span><input class="in" name="where" maxlength="200" placeholder="예: 투니버스, 판도라TV" autocomplete="off"></label>
+      </div>
+      <label><span>자세한 내용</span><textarea class="in" name="detail" id="fDetail" maxlength="5000" rows="7" placeholder="장면, 노래, 등장인물, 같이 본 사람… 떠오르는 건 전부"></textarea></label>
+    </fieldset>
+    <fieldset><legend>답장 받을 곳 (선택)</legend>
+      <label><span>연락처 (이메일 또는 인스타그램)</span><input class="in" name="contact" maxlength="200" autocomplete="off"></label>
+    </fieldset>
+    <div class="hp" aria-hidden="true"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="msg" id="msg" role="status"></p>
+    <div class="foot"><span class="count" id="count">0 / 5000</span><span class="bts"><button class="btn out" type="reset">지우기</button><button class="btn out" type="submit" id="send">보내기</button></span></div>
+  </form>
+  <div class="receipt" id="receipt" aria-live="polite">
+    <div class="box"><span class="ok">i</span><div><h2>접수되었습니다</h2><p>사건 파일을 열었습니다. 단서가 모이면 인스타그램 <a href="https://www.instagram.com/heungsinso.kr/">@heungsinso.kr</a>에 올라갑니다.</p></div></div>
+    <div class="stamp">RECEIVED</div>
+    <dl class="in" id="rList"></dl>
+    <div class="bts"><button class="btn out" type="button" id="again">확인</button></div>
+  </div>
+  <div class="sb"><span id="sbL">준비</span><span>heungsinso · 제보 접수처</span></div>
+</section>
+
+</main>
+
+<style>
+.task{position:fixed;left:0;right:0;bottom:0;height:30px;background:var(--face);box-shadow:inset 0 1px var(--lt),inset 0 2px var(--hi);display:flex;align-items:center;gap:4px;padding:2px 3px 0;z-index:10}
+.start{display:flex;align-items:center;gap:4px;height:23px;padding:0 6px;font-weight:700;text-decoration:none;color:#000;background:var(--face)}
+.start i{width:16px;height:14px;background:conic-gradient(#f00 0 25%,#0a0 0 50%,#ff0 0 75%,#00f 0);display:block}
+.taskbtn{height:23px;padding:0 8px;display:flex;align-items:center;max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:inset 1px 1px var(--dk),inset -1px -1px var(--hi),inset 2px 2px var(--lo);background:repeating-conic-gradient(#c0c0c0 0 25%,#fff 0 50%) 0 0/2px 2px;font-weight:700}
+.tray{margin-left:auto;height:23px;padding:0 10px;display:flex;align-items:center;font-variant-numeric:tabular-nums}
+@media (max-width:520px){.taskbtn{display:none}}
+</style>
+
+<style>
+.lw{position:fixed;z-index:20;left:50%;top:calc(50% - 15px);transform:translate(-50%,-50%);width:min(760px,calc(100vw - 24px));height:min(560px,calc(100vh - 70px));display:none}
+.lw.open{display:flex}
+.lw .tb button{cursor:pointer}
+.lw .tools{display:flex;align-items:center;gap:6px;padding:4px 2px}
+.lw .tools .btn{min-width:0;height:22px}
+.lw .tools .addr{flex:1;padding:3px 5px;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lw .split{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1.2fr) minmax(0,1fr);gap:4px}
+.lw .tbl{background:#fff;overflow:auto}
+.lw table{width:100%;border-collapse:collapse;table-layout:fixed}
+.lw th{position:sticky;top:0;background:var(--face);font-weight:400;text-align:left;padding:2px 6px;box-shadow:inset -1px -1px var(--dk),inset 1px 1px var(--hi),inset -2px -2px var(--lo);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lw td{padding:2px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:default}
+.lw tbody tr:focus{outline:1px dotted #000;outline-offset:-1px}
+.lw tbody tr.sel td{background:var(--navy);color:#fff}
+.lw .c-no{width:9.5em}.lw .c-yr{width:7em}.lw .c-wh{width:11em}.lw .c-at{width:9.5em}
+.lw .det{background:#fff;overflow:auto;padding:8px 10px}
+.lw .det h3{font-size:13px;margin:0 0 4px}
+.lw .det .meta{color:#404040;margin:0 0 8px}
+.lw .det p{white-space:pre-wrap;overflow-wrap:anywhere}
+.lw .state{padding:14px;color:#404040}
+.lwdim{position:fixed;inset:0;z-index:19;display:none}
+.lwdim.open{display:block}
+@media (max-width:620px){.lw .c-wh,.lw .c-at,.lw td:nth-child(4),.lw td:nth-child(5){display:none}}
+</style>
+<div class="lwdim" id="lwDim"></div>
+<section class="win out lw" id="lw" role="dialog" aria-modal="true" aria-labelledby="lwTitle">
+  <div class="tb"><span class="ico"></span><span class="t" id="lwTitle">제보 목록 - 탐색기</span><button class="out" type="button" aria-label="새로 고침" id="lwRe">↻</button><button class="out" type="button" aria-label="닫기" id="lwX">×</button></div>
+  <div class="mb" aria-hidden="true"><span>File</span><span>Edit</span><span>View</span><span>Help</span></div>
+  <div class="tools"><button class="btn out" type="button" id="lwRe2">새로 고침</button><span class="addr in">C:\흥신소\제보함</span></div>
+  <div class="split">
+    <div class="tbl in" id="lwTbl"><div class="state" id="lwState">불러오는 중…</div></div>
+    <div class="det in" id="lwDet"><div class="state">목록에서 제보를 고르면 내용이 여기 나옵니다.</div></div>
+  </div>
+  <div class="sb"><span id="lwCount">0개 개체</span><span>연락처는 공개되지 않습니다</span></div>
+</section>
+
+<footer class="task">
+  <a class="start out" href="index.html"><i></i>Start</a>
+  <span class="taskbtn">제보서.exe</span>
+  <button class="taskbtn idx" type="button" id="taskIndex" hidden>제보 목록</button>
+  <span class="tray in" id="clock">00:00:00</span>
+</footer>
+
+<script>
+{
+/* 구글 앱스 스크립트 웹 앱 주소를 여기에 붙여 넣으세요.
+   예: https://script.google.com/macros/s/AKfy..../exec */
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzizs4gt0ZSG5zL8oDsk1oWkmkB0Jqm-D-_XWbHGcEMDQdqNOAoj2Dr45V9wKAbwo0/exec';
+
+// 시계
+const clock = document.getElementById('clock');
+const tick = () => { clock.textContent = new Date().toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' }); };
+tick(); setInterval(tick, 1000);
+
+// 한글만 굴림으로
+function krWrap(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => (/[가-힣]/.test(n.nodeValue) && !n.parentElement.closest('.kr,script,style,textarea')) ? 1 : 3 });
+  const list = []; while (w.nextNode()) list.push(w.currentNode);
+  for (const n of list) {
+    const frag = document.createDocumentFragment(); let last = 0; const t = n.nodeValue;
+    for (const m of t.matchAll(/[㄰-㆏가-힣][㄰-㆏가-힣\s.,!?'"‘’“”~()0-9·:\-]*/g)) {
+      const txt = m[0].replace(/\s+$/, '');
+      if (m.index > last) frag.append(t.slice(last, m.index));
+      const sp = document.createElement('span'); sp.className = 'kr'; sp.textContent = txt; frag.append(sp);
+      last = m.index + txt.length;
+    }
+    if (last < t.length) frag.append(t.slice(last));
+    n.replaceWith(frag);
+  }
+}
+krWrap(document.body);
+
+// 제보서 번호(임시) — 실제 번호는 시트가 정함
+const pad = n => String(n).padStart(2, '0');
+const draftNo = () => { const d = new Date(); return `T${String(d.getFullYear()).slice(2)}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`; };
+let no = draftNo();
+document.getElementById('draftNo').textContent = 'No. ' + no;
+
+const form = document.getElementById('tipForm'), msg = document.getElementById('msg'), send = document.getElementById('send');
+const detail = document.getElementById('fDetail'), count = document.getElementById('count');
+
+// 작성 중인 내용은 이 브라우저에만 임시 저장
+const KEY = 'heungsinso-tip-draft';
+try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d) for (const [k, v] of Object.entries(d)) if (form.elements[k] && k !== 'website') form.elements[k].value = v; } catch (e) {}
+const saveDraft = () => { try { localStorage.setItem(KEY, JSON.stringify(Object.fromEntries(new FormData(form)))); } catch (e) {} };
+const upd = () => { count.textContent = `${detail.value.length} / 5000`; };
+form.addEventListener('input', () => { saveDraft(); upd(); msg.textContent = ''; });
+form.addEventListener('reset', () => { setTimeout(() => { saveDraft(); upd(); }, 0); });
+upd();
+
+const LABELS = { no: '접수번호', title: '제목', year: '본 시기', where: '본 곳', detail: '내용', contact: '연락처' };
+function showReceipt(data) {
+  const dl = document.getElementById('rList'); dl.textContent = '';
+  for (const k of ['no', 'title', 'year', 'where', 'detail', 'contact']) {
+    if (!data[k]) continue;
+    const dt = document.createElement('dt'); dt.textContent = LABELS[k];
+    const dd = document.createElement('dd'); dd.textContent = k === 'contact' ? '(남김)' : data[k];
+    dl.append(dt, dd);
+  }
+  krWrap(document.getElementById('receipt'));
+  document.getElementById('formSheet').classList.add('flipped');
+  document.getElementById('sbL').textContent = '접수 완료';
+  document.getElementById('again').focus();
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(form));
+  for (const k in data) data[k] = String(data[k]).trim();
+  if (!data.title) { msg.textContent = '제목이나 기억나는 이름을 한 줄이라도 적어 주세요.'; document.getElementById('fTitle').focus(); return; }
+  if (data.website) return; // 스팸 봇
+  if (!ENDPOINT) { msg.textContent = '아직 접수 창구가 연결되지 않았어요. (사이트 주인: ENDPOINT 를 설정해 주세요)'; return; }
+  send.disabled = true; send.textContent = '보내는 중…'; document.getElementById('sbL').textContent = '전송 중…';
+  data.no = no;
+  try {
+    const res = await fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(data) });
+    const out = await res.json().catch(() => ({}));
+    if (!res.ok || out.ok === false) throw new Error('bad');
+    if (out.no) data.no = out.no;
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    showReceipt(data);
+  } catch (err) {
+    msg.textContent = '전송에 실패했어요. 잠시 뒤 다시 눌러 주세요. 쓴 내용은 그대로 남아 있어요.';
+  } finally {
+    send.disabled = false; send.textContent = '보내기'; if (!document.getElementById('formSheet').classList.contains('flipped')) document.getElementById('sbL').textContent = '준비';
+  }
+});
+
+document.getElementById('again').addEventListener('click', () => {
+  form.reset(); upd(); msg.textContent = '';
+  no = draftNo(); document.getElementById('draftNo').textContent = 'No. ' + no;
+  document.getElementById('formSheet').classList.remove('flipped'); document.getElementById('sbL').textContent = '준비';
+  document.getElementById('fTitle').focus();
+});
+
+// ---- 제보 목록 (Index) ----
+const lw = document.getElementById('lw'), lwDim = document.getElementById('lwDim');
+const lwTbl = document.getElementById('lwTbl'), lwDet = document.getElementById('lwDet'), lwCount = document.getElementById('lwCount');
+const taskIndex = document.getElementById('taskIndex');
+let items = [], lwLast = null;
+const el = (tag, txt, cls) => { const e = document.createElement(tag); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; };
+function stateMsg(t) { lwTbl.textContent = ''; lwTbl.append(el('div', t, 'state')); krWrap(lwTbl); }
+function showDetail(it) {
+  lwDet.textContent = '';
+  lwDet.append(el('h3', it.title || '(제목 없음)'));
+  lwDet.append(el('p', [it.no, it.at, it.year && ('본 시기: ' + it.year), it.where && ('본 곳: ' + it.where)].filter(Boolean).join(' · '), 'meta'));
+  lwDet.append(el('p', it.detail || '(자세한 내용 없음)'));
+  krWrap(lwDet);
+}
+function render() {
+  lwCount.textContent = items.length + '개 개체';
+  if (!items.length) { stateMsg('아직 받은 제보가 없습니다.'); return; }
+  const t = el('table'); const cg = document.createElement('colgroup');
+  for (const c of ['c-no', '', 'c-yr', 'c-wh', 'c-at']) { const col = el('col'); if (c) col.className = c; cg.append(col); }
+  const th = el('thead'); const hr = el('tr');
+  for (const h of ['접수번호', '제목', '본 시기', '어디서', '접수일']) hr.append(el('th', h));
+  th.append(hr); const tb = el('tbody');
+  items.forEach((it, i) => {
+    const tr = el('tr'); tr.tabIndex = 0; tr.dataset.i = i;
+    for (const v of [it.no, it.title, it.year, it.where, it.at]) tr.append(el('td', v || ''));
+    tb.append(tr);
+  });
+  t.append(cg, th, tb); lwTbl.textContent = ''; lwTbl.append(t); krWrap(lwTbl);
+}
+function select(tr) {
+  for (const r of lwTbl.querySelectorAll('tr.sel')) r.classList.remove('sel');
+  tr.classList.add('sel'); tr.focus(); showDetail(items[+tr.dataset.i]);
+}
+lwTbl.addEventListener('click', e => { const tr = e.target.closest('tbody tr'); if (tr) select(tr); });
+lwTbl.addEventListener('keydown', e => {
+  const tr = e.target.closest('tbody tr'); if (!tr) return;
+  if (e.key === 'ArrowDown' && tr.nextElementSibling) { e.preventDefault(); select(tr.nextElementSibling); }
+  if (e.key === 'ArrowUp' && tr.previousElementSibling) { e.preventDefault(); select(tr.previousElementSibling); }
+  if (e.key === 'Enter') select(tr);
+});
+async function load() {
+  if (!ENDPOINT) { stateMsg('아직 제보함이 연결되지 않았어요.'); return; }
+  stateMsg('불러오는 중…'); lwCount.textContent = '…';
+  const timer = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 15000));
+  try {
+    const res = await Promise.race([fetch(ENDPOINT + '?list=1'), timer]);
+    const out = await res.json();
+    if (!out || !Array.isArray(out.items)) throw new Error('shape');
+    items = out.items.map(x => ({ no: String(x.no || ''), title: String(x.title || ''), year: String(x.year || ''), where: String(x.where || ''), detail: String(x.detail || ''), at: String(x.at || '') }));
+    render();
+  } catch (err) {
+    lwCount.textContent = '오류';
+    stateMsg('목록을 불러오지 못했어요. 잠시 뒤 새로 고침을 눌러 주세요. (사이트 주인: 앱스 스크립트에 doGet 이 들어간 새 버전을 배포했는지 확인해 주세요)');
+  }
+}
+function openIndex() {
+  lwLast = document.activeElement;
+  lw.classList.add('open'); lwDim.classList.add('open'); taskIndex.hidden = false;
+  document.getElementById('lwX').focus();
+  load();
+}
+function closeIndex() {
+  lw.classList.remove('open'); lwDim.classList.remove('open'); taskIndex.hidden = true;
+  if (lwLast) lwLast.focus();
+}
+document.getElementById('openIndex').addEventListener('click', openIndex);
+taskIndex.addEventListener('click', () => lw.classList.contains('open') ? closeIndex() : openIndex());
+document.getElementById('lwX').addEventListener('click', closeIndex);
+lwDim.addEventListener('click', closeIndex);
+document.getElementById('lwRe').addEventListener('click', load);
+document.getElementById('lwRe2').addEventListener('click', load);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lw.classList.contains('open')) closeIndex(); });
+if (location.hash === '#index') openIndex();
+}
+</script>
+</body>
+</html>
